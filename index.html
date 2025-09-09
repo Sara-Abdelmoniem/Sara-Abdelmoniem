@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ألعاب قرآنية — السؤال ظاهر والإجابة مخفية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    background: #f0f0f5;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    align-items: start; /* Fix alignment issue */
+}
+.card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card-header {
+    padding: 18px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.3rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.card-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease-out, padding 0.6s ease-out;
+    padding: 0 20px;
+    border-top: 1px solid #eee;
+    color: #555;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+.card-body.show {
+    max-height: 500px;
+    padding: 15px 20px;
+}
+.question {
+    padding: 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #333;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.show-btn {
+    color: #f59e0b;
+    font-weight: 700;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+    padding: 12px 15px;
+    text-decoration: none;
+    border-top: 1px solid #eee;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.show-btn:hover {
+    background-color: #fffbeb;
+    color: #d97706;
+}
+/* Gradient styles remain the same */
+.gradient2 {background: linear-gradient(135deg,#3b82f6,#60a5fa);}
+.gradient3 {background: linear-gradient(135deg,#10b981,#34d399);}
+.gradient4 {background: linear-gradient(135deg,#8b5cf6,#a78bfa);}
+.gradient5 {background: linear-gradient(135deg,#ef4444,#f87171);}
+.gradient13 {background: linear-gradient(135deg,#ec4899,#f472b6);}
+.gradient7 {background: linear-gradient(135deg,#f97316,#fb923c);}
+.gradient11 {background: linear-gradient(135deg,#191a70,#232b7c);}
+.gradient9 {background: linear-gradient(135deg,#69e9ff,#a2f3ff);}
+.gradient10 {background: linear-gradient(135deg,#770927,#9f1b1b);}
+.gradient8 {background: linear-gradient(135deg,#066342,#25852a);}
+.gradient12 {background: linear-gradient(135deg,#9462b1,hsl(284, 75%, 71%));}
+.gradient6 {background: linear-gradient(135deg,#36123c,#5f4a63);}
+.gradient14 {background: linear-gradient(135deg,#16373b,#3b5154);}
+.gradient15 {background: linear-gradient(135deg,#83056a,#d897c0);}
+.gradient1 {background: linear-gradient(135deg,#331212,#641e1e);}
+
+</style>
+</head>
+<body>
+
+<h1>ألعاب وقيم تربوية من القرآن (الانشقاق → الشرح)</h1>
+
+<div class="grid">
+
+<div class="card">
+    <div class="card-header gradient1">سورة الانشقاق</div>
+    <div class="question">ما الآية التي ترشدنا لقول: "اللهم يا مقلب القلوب ثبت قلبي على دينك"؟</div>
+    <div class="card-body">
+        <p>
+            فَمَا لَهُمۡ لَا يُؤۡمِنُونَ (20) وَإِذَا قُرِئَ عَلَيۡهِمُ ٱلۡقُرۡءَانُ لَا يَسۡجُدُونَۤ۩ (21)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient2">سورة البروج</div>
+    <div class="question">التوبة مفتوحة لكل الناس، حتى بعد ذنوب كبيرة. ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            إِنَّ ٱلَّذِينَ فَتَنُواْ ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ ثُمَّ لَمۡ يَتُوبُواْ فَلَهُمۡ عَذَابُ جَهَنَّمَ وَلَهُمۡ عَذَابُ ٱلۡحَرِيقِ
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient3">سورة الطارق</div>
+    <div class="question">كل عمل يُكتب والملائكة ترصد أعمالنا، ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            إِن كُلُّ نَفۡسٖ لَّمَّا عَلَيۡهَا حَافِظٞ (4)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient4">سورة الأعلى</div>
+    <div class="question">القرآن محفوظ في ذهن النبي ﷺ، ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            سَنُقۡرِئُكَ فَلَا تَنسَىٰٓ (6)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+
+<div class="card">
+    <div class="card-header gradient5">سورة الغاشية</div>
+    <div class="question">وجوه المؤمنين منعمة في الجنة، ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            وُجُوهٌ يَوْمَئِذٍ نَاعِمَةٌ (8) لِسَعْيِهَا رَاضِيَةٌ (9)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient6">سورة الفجر</div>
+    <div class="question">هدى الله الإنسان وعلمه الصواب والخطأ، واجعله يختار منهما. ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            وَهَدَيۡنَٰهُ ٱلنَّجۡدَيۡنِ (10)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient7">سورة الشمس</div>
+    <div class="question">المكسب الحقيقي عندما أطهر نفسي من الذنوب، ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا (9)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient8">سورة الليل</div>
+    <div class="question">الإنفاق لله وليس لمكافأة الآخرين، ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعۡمَةٍ تُجۡزَىٰٓ (19) إِلَّا ٱبۡتِغَآءَ وَجۡهِ رَبِّهِ ٱلۡأَعۡلَىٰ (20)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient9">سورة الضحى</div>
+    <div class="question">الآخرة أفضل من الدنيا، ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            وَلَلۡأٓخِرَةُ خَيۡرٌ لَّكَ مِنَ ٱلۡأُولَىٰ (4)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient1">سورة الشرح</div>
+    <div class="question">كل ضيق يأتي بعده فرج، ما الآية؟</div>
+    <div class="card-body">
+        <p>
+            فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا (5) إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا (6)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient1">سورة التين</div>
+    <div class="question">ما الآية التي توضح أن الله خلق الإنسان في أحسن صورة؟</div>
+    <div class="card-body">
+        <p>
+            لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ (4)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient2">سورة العلق</div>
+    <div class="question">ما الآية التي تبين أن الله علم الإنسان ما لم يكن يعلمه؟</div>
+    <div class="card-body">
+        <p>
+            ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ (3) ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ (4) عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ (5)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient3">سورة القدر</div>
+    <div class="question">لماذا سُميت ليلة القدر بهذا الاسم وماذا يحدث فيها؟</div>
+    <div class="card-body">
+        <p>
+            لَيۡلَةُ ٱلۡقَدۡرِ خَيۡرٌ مِّنۡ أَلۡفِ شَهۡرٖ (3) تَنَزَّلُ ٱلۡمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذۡنِ رَبِّهِم مِّن كُلِّ أَمۡرٖ (4)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient4">سورة البينة</div>
+    <div class="question">من هم أفضل المخلوقات عند الله؟</div>
+    <div class="card-body">
+        <p>
+            إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَئِكَ هُمْ خَيْرُ الْبَرِيَّةِ (7)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient5">سورة الزلزلة</div>
+    <div class="question">ما الآية التي تدل على أن كل إنسان سيرى نتيجة عمله يوم القيامة؟</div>
+    <div class="card-body">
+        <p>
+            فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ (7) وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ (8)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient6">سورة العصر</div>
+    <div class="question">ما الآية التي تبين أن النجاة من الخسارة تكون بالإيمان والعمل الصالح؟</div>
+    <div class="card-body">
+        <p>
+            إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ (3)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient7">سورة الفيل</div>
+    <div class="question">ما الآية التي تحكي لنا كيف حمى الله الكعبة من أصحاب الفيل؟</div>
+    <div class="card-body">
+        <p>
+            أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ (1)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient8">سورة الكوثر</div>
+    <div class="question">ما الآية التي فيها أمر بالصلاة والتقرب إلى الله بعد نعمة الخير الكثير؟</div>
+    <div class="card-body">
+        <p>
+            فَصَلِّ لِرَبِّكَ وَانْحَرْ (2)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient9">سورة الإخلاص</div>
+    <div class="question">ما الآية التي تؤكد أن الله واحد لا يماثله أحد؟</div>
+    <div class="card-body">
+        <p>
+            قُلْ هُوَ اللَّهُ أَحَدٌ (1)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient1">سورة الفلق</div>
+    <div class="question">ما الآية التي تعلمنا أن نستعيذ بالله من شر ما خلق؟</div>
+    <div class="card-body">
+        <p>
+            قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1) مِن شَرِّ مَا خَلَقَ (2)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+<div class="card">
+    <div class="card-header gradient2">سورة الناس</div>
+    <div class="question">من هو الذي يوسوس في صدور الناس من الجن والإنس؟</div>
+    <div class="card-body">
+        <p>
+            مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (4) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (5) مِنَ الْجِنَّةِ وَالنَّاسِ (6)
+        </p>
+    </div>
+    <div class="show-btn" onclick="toggleCard(this)">اظهر الإجابة</div>
+</div>
+
+</div>
+
+<script>
+function toggleCard(btn) {
+    const card = btn.closest('.card');
+    const body = card.querySelector('.card-body');
+
+    // Close all other open cards
+    document.querySelectorAll('.card-body.show').forEach(otherBody => {
+        if (otherBody !== body) {
+            otherBody.classList.remove('show');
+            const otherBtn = otherBody.nextElementSibling;
+            if (otherBtn) {
+                otherBtn.textContent = 'اظهر الإجابة';
+            }
+        }
+    });
+
+    // Toggle the 'show' class on the clicked card
+    body.classList.toggle('show');
+
+    // Change the button text
+    if (body.classList.contains('show')) {
+        btn.textContent = 'اخفِ الإجابة';
+    } else {
+        btn.textContent = 'اظهر الإجابة';
+    }
+}
+</script>
+
+</body>
+</html>
